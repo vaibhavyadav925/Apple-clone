@@ -1,0 +1,139 @@
+.heading-2 {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 30px;
+  text-align: center;
+  background: linear-gradient(90deg, #ff522fc7, #eb247dd5);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+}
+
+.card-a {
+  margin-top: 3%;
+  margin-left: 3%;
+  display: flex;
+  height: 650px;
+  width: 94%;
+  /* border: 1px solid black; */
+  gap: 4%;
+  box-shadow: 1px;
+}
+
+.card-1 {
+  background-image: url("/iphone17.jpeg");
+  background-size: cover; /* makes the image cover the whole div */
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 620px; /* try giving fixed height first */
+  width: 600px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.25);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card-1:hover {
+  transform: scale(1); /* zoom in */
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4); /* add shadow on hover */
+}
+.card-2 {
+  background-image: url("/iphoneair.jpeg");
+  background-size: cover; /* makes the image cover the whole div */
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 620px; /* try giving fixed height first */
+  width: 600px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.25);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card-2:hover {
+  transform: scale(1); /* zoom in */
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4); /* add shadow on hover */
+}
+.card-3 {
+  background-image: url("/watch.jpeg");
+  background-size: cover; /* makes the image cover the whole div */
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 620px; /* try giving fixed height first */
+  width: 600px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.25);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card-3:hover {
+  transform: scale(1); /* zoom in */
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4); /* add shadow on hover */
+}
+.heading-3 {
+  margin-left: 8%;
+  margin-top: 8%;
+}
+.in-card {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 30px;
+}
+.in-card-2 {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 20px;
+}
+h4 {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: x-large;
+}
+
+.card-b {
+  margin-left: 3%;
+  margin-top: 2%;
+  display: flex;
+  height: 630px;
+  width: 94%;
+  /* border: 1px solid black; */
+  gap: 4%;
+  box-shadow: 1px;
+}
+.card-4 {
+  background-image: url("/diwali.jpeg");
+  background-size: cover; /* makes the image cover the whole div */
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 620px; /* try giving fixed height first */
+  width: 600px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.25);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card-4:hover {
+  transform: scale(1); /* zoom in */
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4); /* add shadow on hover */
+}
+.card-5 {
+  background-image: url("/airpods.jpeg");
+  background-size: cover; /* makes the image cover the whole div */
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 620px; /* try giving fixed height first */
+  width: 600px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.25);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card-5:hover {
+  transform: scale(1); /* zoom in */
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4); /* add shadow on hover */
+}
+.card-6 {
+  background-image: url("/macbook.jpeg");
+  background-size: cover; /* makes the image cover the whole div */
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 620px; /* try giving fixed height first */
+  width: 600px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.25);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card-6:hover {
+  transform: scale(1); /* zoom in */
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4); /* add shadow on hover */
+}
